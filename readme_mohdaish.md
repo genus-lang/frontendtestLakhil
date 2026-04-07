@@ -139,3 +139,4 @@ Overall, the project is organized and scalable, and it separates logic and UI pr
 This project helped me understand how a real-world Next.js application is structured using components, views, and routing.
 
 It also gave me exposure to features like admin dashboards, multi-language support, and modular UI design.
+This README was created as part of the frontend test submission.
