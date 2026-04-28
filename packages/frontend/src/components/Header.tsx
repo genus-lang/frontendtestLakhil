@@ -446,30 +446,30 @@ export function Header() {
                     >
                       {t('Awareness')}
                     </a>
-                    <a
+                    {/* <a
                       href="/resources/career"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Career Resources')}
-                    </a>
-                    <a
+                    </a> */}
+                    {/* <a
                       href="/resources/digital-literacy"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Digital Literacy')}
-                    </a>
-                    <a
+                    </a> */}
+                    {/* <a
                       href="/resources/cyber-safety"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('CyberSafety Res')}
-                    </a>
+                    </a> 
                     <a
                       href="/resources/environmental"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Environmental')}
-                    </a>
+                    </a>*/}
                   </div>
 
                   {/* Column 2 - Media & Updates */}
@@ -479,18 +479,18 @@ export function Header() {
                         Media & Updates
                       </p>
                     </div>
-                    <a
+                    {/* <a
                       href="/resources/media"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Media')}
-                    </a>
+                    </a>*/}
                     <a
                       href="/news"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('News')}
-                    </a>
+                    </a> 
                     <a
                       href="/events"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
