@@ -124,10 +124,10 @@ export default function SkillDevelopment() {
           <div className="grid md:grid-cols-5 gap-8 items-center">
             <div className="md:col-span-3">
               <h1 className="text-[42px] font-bold text-[#111827] dark:text-[#E5E7EB] mb-4 font-['Poppins',sans-serif] leading-tight">
-                Build Skills. Unlock Real Opportunities.
+                Building Skills for Real Opportunities
               </h1>
               <p className="text-[16px] text-[#6B7280] dark:text-[#9CA3AF] mb-6 font-['Inter',sans-serif] leading-relaxed">
-                Empowering individuals with practical, hands-on training and creative exposure. Collaborating with the cultural and creative sectors to prepare you for real-world success.
+                Empowering individuals through practical training and creative exposure, including collaboration with the drama sector under the Ministry of Culture.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a 

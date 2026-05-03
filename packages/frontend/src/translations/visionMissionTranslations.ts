@@ -10,22 +10,17 @@ export const visionMissionTranslations = {
     // Vision & Mission
     visionMission: {
       vision: {
-        heading: 'Women Empowerment Initiative We focus on empowering women by',
-        points: [
-          'Providing skill-based training to those who lack opportunities',
-          'Helping them create handmade products',
-          'Supporting them in bringing their products to the market',
-          'Encouraging financial independence and self-confidence',
-        ],
+        heading: 'Our Vision',
+        statement: 'A society where every child has equal access to education and opportunities.',
       },
       mission: {
-        heading: 'Our focus area ',
+        heading: 'Our Mission',
         points: [
-          'Career guidance and youth development',
-          'Women empowerment and skill development',
-          'Awareness and community building',
-          'Creating real opportunities for growth',
-          'Promoting digital literacy and modern learning skills',
+          'Provide digital education to underserved students',
+          'Guide children toward informed career choices',
+          'Spread awareness on cyber safety and digital responsibility',
+          'Encourage environmental awareness at the community level',
+          'Work closely with schools, volunteers, and local communities',
         ],
       },
     },
@@ -98,12 +93,7 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'हमारा दृष्टिकोण',
-        points: [
-          'अवसरों की कमी वाले लोगों को कौशल-आधारित प्रशिक्षण प्रदान करना',
-          'उन्हें हस्तनिर्मित उत्पाद बनाने में मदद करना',
-          'उनके उत्पादों को बाजार में लाने में उनका समर्थन करना',
-          'वित्तीय स्वतंत्रता और आत्मविश्वास को प्रोत्साहित करना',
-        ],
+        statement: 'एक ऐसा समाज जहां प्रत्येक बच्चे को शिक्षा और अवसरों तक समान पहुंच हो।',
       },
       mission: {
         heading: 'हमारा मिशन',
@@ -185,12 +175,7 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'Nuestra Visión',
-        points: [
-          'Proporcionar capacitación basada en habilidades a quienes carecen de oportunidades',
-          'Ayudándoles a crear productos hechos a mano',
-          'Apoyándoles en llevar sus productos al mercado',
-          'Fomentando la independencia financiera y la confianza en sí mismas',
-        ],
+        statement: 'Una sociedad donde cada niño tenga igual acceso a la educación y las oportunidades.',
       },
       mission: {
         heading: 'Nuestra Misión',
@@ -272,12 +257,7 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'Notre Vision',
-        points: [
-          'Fournir une formation basée sur les compétences à ceux qui manquent d\'opportunités',
-          'Les aider à créer des produits artisanaux',
-          'Les soutenir dans l\'apport de leurs produits sur le marché',
-          'Encourager l\'indépendance financière et la confiance en soi',
-        ],
+        statement: 'Une société où chaque enfant a un accès égal à l\'éducation et aux opportunités.',
       },
       mission: {
         heading: 'Notre Mission',

@@ -6,83 +6,83 @@ export const teamTranslations = {
       heading: 'Team Lakhil Raj Welfare Foundation',
       subtext: 'The dedicated people behind our mission to empower communities through education.',
     },
-
+    
     // Team Section
     team: {
       sectionTitle: 'Our Team',
       subtitle: 'Meet the passionate individuals working every day to make education accessible to all.',
       members: [
         {
-          name: 'Pushpa Rani',
-          role: 'Founder',
+          name: 'Rajesh Kumar',
+          role: 'Founder & Director',
           type: 'leadership',
         },
         {
-          name: 'Naresh Gaur',
-          role: 'Founder',
-          type: 'leadership',
-        },
-        {
-          name: 'Ashneet Kaur',
-          role: 'PR Manager',
-          type: 'leadership',
-        },
-        {
-          name: 'Akshay',
-          role: 'Operations Manager & Data',
+          name: 'Priya Sharma',
+          role: 'Program Manager',
           type: 'staff',
         },
         {
-          name: ' Ayush ',
-          role: 'Tech Manager   ',
+          name: 'Amit Patel',
+          role: 'Operations Lead',
           type: 'staff',
         },
         {
-          name: ' Meghra meena ',
-          role: 'Tech Manager& Graphic ',
-          type: 'leadership',
+          name: 'Neha Singh',
+          role: 'Community Outreach Coordinator',
+          type: 'staff',
         },
         {
-          name: 'Sumit kumar',
-          role: 'director physiotherapist yoga',
-          type: 'leadership',
+          name: 'Vikram Desai',
+          role: 'Education Specialist',
+          type: 'staff',
+        },
+        {
+          name: 'Anjali Reddy',
+          role: 'Volunteer Coordinator',
+          type: 'volunteer',
+        },
+        {
+          name: 'Rahul Verma',
+          role: 'Senior Volunteer',
+          type: 'volunteer',
         },
         {
           name: 'Meera Kapoor',
-          role: ' social  media head',
+          role: 'Teaching Volunteer',
           type: 'volunteer',
         },
       ],
     },
-
+    
     // Advisory Board Section
     advisory: {
       sectionTitle: 'Advisory Board',
       subtitle: 'Experienced advisors guiding our strategic direction and ensuring impact.',
       members: [
         {
-          name: 'Naresh Gaur',
+          name: 'Dr. Sunita Rao',
           expertise: 'Education Policy',
-          experience: '4 years',
+          experience: '25+ years',
         },
         {
-          name: 'Pushpa Rani',
+          name: 'Prof. Anil Khanna',
           expertise: 'Rural Development',
-          experience: '3 years',
+          experience: '30+ years',
         },
-        // {
-        //   name: 'Kavita Menon',
-        //   expertise: 'Nonprofit Management',
-        //   experience: '18+ years',
-        // },
-        // {
-        //   name: 'Ravi Malhotra',
-        //   expertise: 'Social Innovation',
-        //   experience: '22+ years',
-        // },
+        {
+          name: 'Kavita Menon',
+          expertise: 'Nonprofit Management',
+          experience: '18+ years',
+        },
+        {
+          name: 'Ravi Malhotra',
+          expertise: 'Social Innovation',
+          experience: '22+ years',
+        },
       ],
     },
-
+    
     // Partners Section
     partners: {
       sectionTitle: 'Partners & Supporters',
@@ -94,7 +94,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   hi: {
     hero: {
       eyebrow: 'हमारे लोगों से मिलें',
@@ -135,7 +135,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   es: {
     hero: {
       eyebrow: 'Conoce a Nuestra Gente',
@@ -176,7 +176,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   fr: {
     hero: {
       eyebrow: 'Rencontrez Notre Équipe',
@@ -217,7 +217,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   de: {
     hero: {
       eyebrow: 'Lernen Sie Unsere Menschen Kennen',
@@ -258,7 +258,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   pt: {
     hero: {
       eyebrow: 'Conheça Nossa Equipe',
@@ -299,7 +299,7 @@ export const teamTranslations = {
       },
     },
   },
-
+  
   zh: {
     hero: {
       eyebrow: '认识我们的团队',
