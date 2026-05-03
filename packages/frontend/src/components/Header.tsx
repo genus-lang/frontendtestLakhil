@@ -119,12 +119,12 @@ export function Header() {
                 >
                   {t('Vision Mission')}
                 </a>
-                <a
+                {/*<a
                   href="/founder-message"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t("Founder's Message")}
-                </a>
+                </a>*/}
                 <a
                   href="/our-story"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
@@ -132,7 +132,7 @@ export function Header() {
                   {t('Our Story')}
                 </a>
                 <a
-                  href="/our-story#values"
+                  href="/our-story#our-values"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Our Values')}
@@ -150,14 +150,14 @@ export function Header() {
                   href="/team"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
-                  {t('Team LAKHIL RAJ WELFARE FOUNDATION')}
+                  {t('Team LAKHIL RAJ')}
                 </a>
-                <a
+                {/*<a
                   href="/team#advisory"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Advisory Board')}
-                </a>
+                </a>*/}
 
                 <div className="border-t border-[#E5E7EB] dark:border-[#1F4D47] my-2"></div>
 
@@ -251,6 +251,12 @@ export function Header() {
                       🏥 {t('Health')}
                     </a>
                     <a
+                      href="/blood-donation"
+                      className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
+                    >
+                      🩸 Blood Donation
+                    </a>
+                    <a
                       href="/women-empowerment"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
@@ -296,12 +302,29 @@ export function Header() {
                   {t('Overview')}
                 </a>
                 <div className="border-t border-[#E5E7EB] dark:border-[#1F4D47] my-2"></div>
-
+                <a
+                  href="/impact/numbers"
+                  className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Numbers')}
+                </a>
                 <a
                   href="/success-stories"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Success Stories')}
+                </a>
+                <a
+                  href="/impact/case-studies"
+                  className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Case Studies')}
+                </a>
+                <a
+                  href="/before-after"
+                  className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Before After')}
                 </a>
                 <a
                   href="/testimonials"
@@ -316,18 +339,18 @@ export function Header() {
                 >
                   {t('Annual Report')}
                 </a>
-                {/* <a
+                <a
                   href="/impact/program-outcomes"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Outcomes')}
-                </a> */}
-                {/* <a
+                </a>
+                <a
                   href="/impact/program-reports"
                   className="block px-4 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Reports')}
-                </a> */}
+                </a>
               </div>
             )}
           </div>
@@ -446,30 +469,30 @@ export function Header() {
                     >
                       {t('Awareness')}
                     </a>
-                    {/* <a
+                    <a
                       href="/resources/career"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Career Resources')}
-                    </a> */}
-                    {/* <a
+                    </a>
+                    <a
                       href="/resources/digital-literacy"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Digital Literacy')}
-                    </a> */}
-                    {/* <a
+                    </a>
+                    <a
                       href="/resources/cyber-safety"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('CyberSafety Res')}
-                    </a> 
+                    </a>
                     <a
                       href="/resources/environmental"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Environmental')}
-                    </a>*/}
+                    </a>
                   </div>
 
                   {/* Column 2 - Media & Updates */}
@@ -479,18 +502,18 @@ export function Header() {
                         Media & Updates
                       </p>
                     </div>
-                    {/* <a
+                    <a
                       href="/resources/media"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('Media')}
-                    </a>*/}
+                    </a>
                     <a
                       href="/news"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
                     >
                       {t('News')}
-                    </a> 
+                    </a>
                     <a
                       href="/events"
                       className="block px-3 py-2.5 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:bg-[#F9FAFB] dark:hover:bg-[#1F4D47] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] rounded transition-colors"
@@ -800,6 +823,13 @@ export function Header() {
                   🏥 {t('Health')}
                 </a>
                 <a
+                  href="/blood-donation"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  🩸 Blood Donation
+                </a>
+                <a
                   href="/women-empowerment"
                   onClick={closeMobileMenu}
                   className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
@@ -850,11 +880,32 @@ export function Header() {
                   {t('Overview')}
                 </a>
                 <a
+                  href="/impact/numbers"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Numbers')}
+                </a>
+                <a
                   href="/success-stories"
                   onClick={closeMobileMenu}
                   className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Success Stories')}
+                </a>
+                <a
+                  href="/impact/case-studies"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Case Studies')}
+                </a>
+                <a
+                  href="/before-after"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Before After')}
                 </a>
                 <a
                   href="/testimonials"
@@ -869,6 +920,20 @@ export function Header() {
                   className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
                 >
                   {t('Annual Report')}
+                </a>
+                <a
+                  href="/impact/program-outcomes"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Outcomes')}
+                </a>
+                <a
+                  href="/impact/program-reports"
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[13px] text-[#6B7280] dark:text-[#9CA3AF] hover:text-[#1E7A6E] dark:hover:text-[#4FD1C5] transition-colors"
+                >
+                  {t('Reports')}
                 </a>
               </div>
             </div>
