@@ -11,16 +11,20 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'Our Vision',
-        statement: 'A society where every child has equal access to education and opportunities.',
+        points: [
+          'Providing skill-based training to those who lack opportunities',
+          'Helping them create handmade products',
+          'Supporting them in bringing their products to the market',
+          'Encouraging financial independence and self-confidence',
+        ],
       },
       mission: {
         heading: 'Our Mission',
         points: [
-          'Provide digital education to underserved students',
-          'Guide children toward informed career choices',
-          'Spread awareness on cyber safety and digital responsibility',
-          'Encourage environmental awareness at the community level',
-          'Work closely with schools, volunteers, and local communities',
+          'Career guidance and youth development',
+          'Women empowerment and skill development',
+          'Awareness and community building',
+          'Creating real opportunities for growth',
         ],
       },
     },
@@ -67,11 +71,11 @@ export const visionMissionTranslations = {
     alignment: {
       sectionTitle: 'Alignment With Our Work',
       points: [
-        'Our programs directly reflect our mission',
-        'Vision guides long-term planning',
-        'Volunteers are aligned with our values',
-        'Communities participate in decision-making',
-      ],
+        'Team members work with a shared vision and clearly defined roles',
+        'Strong communication ensures smooth coordination and teamwork',
+        'Alignment helps us stay focused on our goals',
+        'Clear roles reduce confusion and improve efficiency',
+        'Collective efforts lead to a stronger impact in the community',      ],
     },
     
     // CTA Section
