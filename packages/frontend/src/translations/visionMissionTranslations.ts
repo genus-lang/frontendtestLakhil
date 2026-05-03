@@ -10,7 +10,7 @@ export const visionMissionTranslations = {
     // Vision & Mission
     visionMission: {
       vision: {
-        heading: 'Our Vision',
+        heading: 'Women Empowerment Initiative We focus on empowering women by',
         points: [
           'Providing skill-based training to those who lack opportunities',
           'Helping them create handmade products',
@@ -19,12 +19,13 @@ export const visionMissionTranslations = {
         ],
       },
       mission: {
-        heading: 'Our Mission',
+        heading: 'Our focus area ',
         points: [
           'Career guidance and youth development',
           'Women empowerment and skill development',
           'Awareness and community building',
           'Creating real opportunities for growth',
+          'Promoting digital literacy and modern learning skills',
         ],
       },
     },
@@ -71,11 +72,11 @@ export const visionMissionTranslations = {
     alignment: {
       sectionTitle: 'Alignment With Our Work',
       points: [
-        'Team members work with a shared vision and clearly defined roles',
-        'Strong communication ensures smooth coordination and teamwork',
-        'Alignment helps us stay focused on our goals',
-        'Clear roles reduce confusion and improve efficiency',
-        'Collective efforts lead to a stronger impact in the community',      ],
+        'Our programs directly reflect our mission',
+        'Vision guides long-term planning',
+        'Volunteers are aligned with our values',
+        'Communities participate in decision-making',
+      ],
     },
     
     // CTA Section
@@ -97,7 +98,12 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'हमारा दृष्टिकोण',
-        statement: 'एक ऐसा समाज जहां प्रत्येक बच्चे को शिक्षा और अवसरों तक समान पहुंच हो।',
+        points: [
+          'अवसरों की कमी वाले लोगों को कौशल-आधारित प्रशिक्षण प्रदान करना',
+          'उन्हें हस्तनिर्मित उत्पाद बनाने में मदद करना',
+          'उनके उत्पादों को बाजार में लाने में उनका समर्थन करना',
+          'वित्तीय स्वतंत्रता और आत्मविश्वास को प्रोत्साहित करना',
+        ],
       },
       mission: {
         heading: 'हमारा मिशन',
@@ -179,7 +185,12 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'Nuestra Visión',
-        statement: 'Una sociedad donde cada niño tenga igual acceso a la educación y las oportunidades.',
+        points: [
+          'Proporcionar capacitación basada en habilidades a quienes carecen de oportunidades',
+          'Ayudándoles a crear productos hechos a mano',
+          'Apoyándoles en llevar sus productos al mercado',
+          'Fomentando la independencia financiera y la confianza en sí mismas',
+        ],
       },
       mission: {
         heading: 'Nuestra Misión',
@@ -261,7 +272,12 @@ export const visionMissionTranslations = {
     visionMission: {
       vision: {
         heading: 'Notre Vision',
-        statement: 'Une société où chaque enfant a un accès égal à l\'éducation et aux opportunités.',
+        points: [
+          'Fournir une formation basée sur les compétences à ceux qui manquent d\'opportunités',
+          'Les aider à créer des produits artisanaux',
+          'Les soutenir dans l\'apport de leurs produits sur le marché',
+          'Encourager l\'indépendance financière et la confiance en soi',
+        ],
       },
       mission: {
         heading: 'Notre Mission',
