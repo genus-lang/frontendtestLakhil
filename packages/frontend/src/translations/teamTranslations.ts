@@ -35,11 +35,11 @@ export const teamTranslations = {
         {
           name: ' Ayush ',
           role: 'Tech Manager   ',
-          type: 'staff',
+          type: 'leadership',
         },
         {
           name: ' Meghra meena ',
-          role: 'Tech Manager& Graphic ',
+          role: 'Tech Manager & Graphic',
           type: 'leadership',
         },
         {
@@ -63,7 +63,7 @@ export const teamTranslations = {
         {
           name: 'Naresh Gaur',
           expertise: 'Education Policy',
-          experience: '4 years',
+          experience: '3 years',
         },
         {
           name: 'Pushpa Rani',
