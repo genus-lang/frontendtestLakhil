@@ -79,7 +79,7 @@ export function TeamGrid({ sectionTitle, subtitle, members }: TeamGridProps) {
                   <ImageWithFallback
                     src={teamImages[index % teamImages.length]}
                     alt={member.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500"
                   />
                   {/* Overlay on Hover */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1E7A6E]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
